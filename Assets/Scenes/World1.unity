@@ -9135,6 +9135,8 @@ MonoBehaviour:
   m_Script: {fileID: 11500000, guid: affc194fc4b10114294484221749ed66, type: 3}
   m_Name: 
   m_EditorClassIdentifier: Assembly-CSharp::Goal
+  endsLevel: 0
+  reachedClip: {fileID: 8300000, guid: 1d6c4981d5e685d4eac3c47e6833e6d2, type: 3}
 --- !u!61 &1951755438
 BoxCollider2D:
   m_ObjectHideFlags: 0
