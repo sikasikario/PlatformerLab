@@ -10030,6 +10030,68 @@ PrefabInstance:
     m_AddedGameObjects: []
     m_AddedComponents: []
   m_SourcePrefab: {fileID: 100100000, guid: fc306751de29de04784692a22156ce25, type: 3}
+--- !u!1001 &806245073
+PrefabInstance:
+  m_ObjectHideFlags: 0
+  serializedVersion: 2
+  m_Modification:
+    serializedVersion: 3
+    m_TransformParent: {fileID: 1409425244}
+    m_Modifications:
+    - target: {fileID: 1018278079977506751, guid: ff17d077884f7475fb4334701c97851e, type: 3}
+      propertyPath: m_Name
+      value: Star
+      objectReference: {fileID: 0}
+    - target: {fileID: 7380830943134728621, guid: ff17d077884f7475fb4334701c97851e, type: 3}
+      propertyPath: m_LocalPosition.x
+      value: 175.5
+      objectReference: {fileID: 0}
+    - target: {fileID: 7380830943134728621, guid: ff17d077884f7475fb4334701c97851e, type: 3}
+      propertyPath: m_LocalPosition.y
+      value: 2.5
+      objectReference: {fileID: 0}
+    - target: {fileID: 7380830943134728621, guid: ff17d077884f7475fb4334701c97851e, type: 3}
+      propertyPath: m_LocalPosition.z
+      value: 0
+      objectReference: {fileID: 0}
+    - target: {fileID: 7380830943134728621, guid: ff17d077884f7475fb4334701c97851e, type: 3}
+      propertyPath: m_LocalRotation.w
+      value: 1
+      objectReference: {fileID: 0}
+    - target: {fileID: 7380830943134728621, guid: ff17d077884f7475fb4334701c97851e, type: 3}
+      propertyPath: m_LocalRotation.x
+      value: 0
+      objectReference: {fileID: 0}
+    - target: {fileID: 7380830943134728621, guid: ff17d077884f7475fb4334701c97851e, type: 3}
+      propertyPath: m_LocalRotation.y
+      value: 0
+      objectReference: {fileID: 0}
+    - target: {fileID: 7380830943134728621, guid: ff17d077884f7475fb4334701c97851e, type: 3}
+      propertyPath: m_LocalRotation.z
+      value: 0
+      objectReference: {fileID: 0}
+    - target: {fileID: 7380830943134728621, guid: ff17d077884f7475fb4334701c97851e, type: 3}
+      propertyPath: m_LocalEulerAnglesHint.x
+      value: 0
+      objectReference: {fileID: 0}
+    - target: {fileID: 7380830943134728621, guid: ff17d077884f7475fb4334701c97851e, type: 3}
+      propertyPath: m_LocalEulerAnglesHint.y
+      value: 0
+      objectReference: {fileID: 0}
+    - target: {fileID: 7380830943134728621, guid: ff17d077884f7475fb4334701c97851e, type: 3}
+      propertyPath: m_LocalEulerAnglesHint.z
+      value: 0
+      objectReference: {fileID: 0}
+    m_RemovedComponents: []
+    m_RemovedGameObjects: []
+    m_AddedGameObjects: []
+    m_AddedComponents: []
+  m_SourcePrefab: {fileID: 100100000, guid: ff17d077884f7475fb4334701c97851e, type: 3}
+--- !u!4 &806245074 stripped
+Transform:
+  m_CorrespondingSourceObject: {fileID: 7380830943134728621, guid: ff17d077884f7475fb4334701c97851e, type: 3}
+  m_PrefabInstance: {fileID: 806245073}
+  m_PrefabAsset: {fileID: 0}
 --- !u!1001 &871492558
 PrefabInstance:
   m_ObjectHideFlags: 0
@@ -11606,6 +11668,8 @@ Transform:
   - {fileID: 191619385}
   - {fileID: 359863679}
   - {fileID: 1769230907}
+  - {fileID: 1557204609}
+  - {fileID: 806245074}
   m_Father: {fileID: 0}
   m_LocalEulerAnglesHint: {x: 0, y: 0, z: 0}
 --- !u!1001 &1431583971
@@ -11844,6 +11908,68 @@ PrefabInstance:
 Transform:
   m_CorrespondingSourceObject: {fileID: 5326673393112750069, guid: 377021c28c9a6a64aa67c61379734591, type: 3}
   m_PrefabInstance: {fileID: 1526330982}
+  m_PrefabAsset: {fileID: 0}
+--- !u!1001 &1557204608
+PrefabInstance:
+  m_ObjectHideFlags: 0
+  serializedVersion: 2
+  m_Modification:
+    serializedVersion: 3
+    m_TransformParent: {fileID: 1409425244}
+    m_Modifications:
+    - target: {fileID: 1018278079977506751, guid: ff17d077884f7475fb4334701c97851e, type: 3}
+      propertyPath: m_Name
+      value: Star
+      objectReference: {fileID: 0}
+    - target: {fileID: 7380830943134728621, guid: ff17d077884f7475fb4334701c97851e, type: 3}
+      propertyPath: m_LocalPosition.x
+      value: 143.5
+      objectReference: {fileID: 0}
+    - target: {fileID: 7380830943134728621, guid: ff17d077884f7475fb4334701c97851e, type: 3}
+      propertyPath: m_LocalPosition.y
+      value: 2.5
+      objectReference: {fileID: 0}
+    - target: {fileID: 7380830943134728621, guid: ff17d077884f7475fb4334701c97851e, type: 3}
+      propertyPath: m_LocalPosition.z
+      value: 0
+      objectReference: {fileID: 0}
+    - target: {fileID: 7380830943134728621, guid: ff17d077884f7475fb4334701c97851e, type: 3}
+      propertyPath: m_LocalRotation.w
+      value: 1
+      objectReference: {fileID: 0}
+    - target: {fileID: 7380830943134728621, guid: ff17d077884f7475fb4334701c97851e, type: 3}
+      propertyPath: m_LocalRotation.x
+      value: 0
+      objectReference: {fileID: 0}
+    - target: {fileID: 7380830943134728621, guid: ff17d077884f7475fb4334701c97851e, type: 3}
+      propertyPath: m_LocalRotation.y
+      value: 0
+      objectReference: {fileID: 0}
+    - target: {fileID: 7380830943134728621, guid: ff17d077884f7475fb4334701c97851e, type: 3}
+      propertyPath: m_LocalRotation.z
+      value: 0
+      objectReference: {fileID: 0}
+    - target: {fileID: 7380830943134728621, guid: ff17d077884f7475fb4334701c97851e, type: 3}
+      propertyPath: m_LocalEulerAnglesHint.x
+      value: 0
+      objectReference: {fileID: 0}
+    - target: {fileID: 7380830943134728621, guid: ff17d077884f7475fb4334701c97851e, type: 3}
+      propertyPath: m_LocalEulerAnglesHint.y
+      value: 0
+      objectReference: {fileID: 0}
+    - target: {fileID: 7380830943134728621, guid: ff17d077884f7475fb4334701c97851e, type: 3}
+      propertyPath: m_LocalEulerAnglesHint.z
+      value: 0
+      objectReference: {fileID: 0}
+    m_RemovedComponents: []
+    m_RemovedGameObjects: []
+    m_AddedGameObjects: []
+    m_AddedComponents: []
+  m_SourcePrefab: {fileID: 100100000, guid: ff17d077884f7475fb4334701c97851e, type: 3}
+--- !u!4 &1557204609 stripped
+Transform:
+  m_CorrespondingSourceObject: {fileID: 7380830943134728621, guid: ff17d077884f7475fb4334701c97851e, type: 3}
+  m_PrefabInstance: {fileID: 1557204608}
   m_PrefabAsset: {fileID: 0}
 --- !u!1001 &1593995444
 PrefabInstance:
