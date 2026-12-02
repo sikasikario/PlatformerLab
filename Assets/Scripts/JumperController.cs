@@ -69,9 +69,20 @@ public class JumperController : MonoBehaviour
         else
             direction *= -1;                                                  // otherwise wander
 
+        if (!GroundAhead(direction)) direction *= -1;   // never hop into a pit
+        float forward = GroundAhead(direction) ? jumpForward : 0f;
+
         spriteRenderer.flipX = direction > 0;   // the frames face left
-        rb.linearVelocity = new Vector2(direction * jumpForward, jumpUp);
+        rb.linearVelocity = new Vector2(direction * forward, jumpUp);
         restTimer = restTime;
+    }
+
+    // Is there ground where a hop in this direction would land?
+    private bool GroundAhead(int dir)
+    {
+        float hopLength = jumpForward * 2f * jumpUp / (Mathf.Abs(Physics2D.gravity.y) * rb.gravityScale);
+        Vector2 landing = rb.position + new Vector2(dir * hopLength, 0.5f);
+        return Physics2D.Raycast(landing, Vector2.down, 1.5f, groundLayer).collider != null;
     }
 
     void OnCollisionEnter2D(Collision2D collision)
